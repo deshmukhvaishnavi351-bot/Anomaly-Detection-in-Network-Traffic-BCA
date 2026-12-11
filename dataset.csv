@@ -1,0 +1,11 @@
+duration,src_bytes,dst_bytes,protocol,label
+10,100,200,TCP,Normal
+15,150,250,TCP,Normal
+20,200,300,UDP,Normal
+5,5000,100,UDP,Anomaly
+2,10000,50,TCP,Anomaly
+30,300,400,TCP,Normal
+1,15000,20,UDP,Anomaly
+12,120,220,TCP,Normal
+3,9000,30,UDP,Anomaly
+25,250,350,TCP,Normal
